@@ -14,6 +14,7 @@ for n, f in films.items():
     same = [m for m in names if films[m]['parody'] == f['parody'] and films[m]['video']]; i = same.index(n) if n in same else -1; more = [m for m in (same[i + 1:] + same[:max(i, 0)]) if m != n][:4]
     play = f'<video class="wt-play" controls playsinline preload="metadata" poster="{e(f["poster"])}" src="{e(f["video"])}">Your browser can’t play this film.</video>' if f['video'] else f'<div class="wt-none"><img src="{e(f["poster"])}" width="300" height="450" alt="{e(t)} poster"><p>This one hasn’t been filmed yet.</p></div>'
     edit = f'<div class="xs-ctas"><a class="xs-btn xs-gold" href="https://studio.bmoviesx.com/open.html?film={n}">Open in the editor</a></div><p class="wt-say">You get your own copy: every shot, the narration and the music, on a timeline.</p>' if f['editor'] else ''
+    owner = '<div class="wt-owner"><p><b>This is an unofficial parody.</b> The people who own these characters didn’t make it or approve it.</p><p><b>Are they yours?</b> We’d like to make this one with you. <a href="https://x.com/bMoviesX">Talk to us</a></p></div>' if f['parody'] else ''
     rail = ''.join(f'<a href="/film/{m}"><img src="{e(films[m]["poster"])}" width="300" height="450" alt="" loading="lazy"><b>{e(films[m]["title"])}</b></a>' for m in more)
     card = '<meta property="og:image" content="https://bmoviesx.com/og-image-v2.jpg">\n<meta name="twitter:card" content="summary_large_image">' if f['parody'] else f'<meta property="og:image" content="https://bmoviesx.com{e(f["poster"])}">\n<meta property="og:image:alt" content="{e(t)} poster">\n<meta name="twitter:card" content="summary">' # a parody gets no card of its own
     (out / f'{n}.html').write_text(f'''<!doctype html>
@@ -34,7 +35,7 @@ for n, f in films.items():
 <body>
 {top}<main class="wt xs-wrap">
 {play}
-<div class="wt-about"><p class="wt-kind">{"Parody" if f["parody"] else "House original"}</p><h1>{e(t)}</h1>{f"<p class='wt-story'>{e(f['story'])}</p>" if f["story"] else ""}{edit}</div>
+<div class="wt-about"><p class="wt-kind">{"Parody" if f["parody"] else "House original"}</p><h1>{e(t)}</h1>{f"<p class='wt-story'>{e(f['story'])}</p>" if f["story"] else ""}{edit}{owner}</div>
 <section class="wt-more"><h2>More to watch</h2><div>{rail}</div></section>
 </main>
 {foot}''', 'utf8')
