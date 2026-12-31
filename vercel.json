@@ -24,5 +24,12 @@
       "*": false,
       "main": true
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/studio",
+      "destination": "https://app.bmoviesx.com",
+      "permanent": false
+    }
+  ]
 }
