@@ -15,6 +15,7 @@ for n, f in films.items():
     play = f'<video class="wt-play" controls playsinline preload="metadata" poster="{e(f["poster"])}" src="{e(f["video"])}">Your browser can’t play this film.</video>' if f['video'] else f'<div class="wt-none"><img src="{e(f["poster"])}" width="300" height="450" alt="{e(t)} poster"><p>This one hasn’t been filmed yet.</p></div>'
     edit = f'<div class="xs-ctas"><a class="xs-btn xs-gold" href="https://studio.bmoviesx.com/open.html?film={n}">Open in the editor</a></div><p class="wt-say">You get your own copy: every shot, the narration and the music, on a timeline.</p>' if f['editor'] else ''
     rail = ''.join(f'<a href="/film/{m}"><img src="{e(films[m]["poster"])}" width="300" height="450" alt="" loading="lazy"><b>{e(films[m]["title"])}</b></a>' for m in more)
+    card = '<meta property="og:image" content="https://bmoviesx.com/og-image-v2.jpg">\n<meta name="twitter:card" content="summary_large_image">' if f['parody'] else f'<meta property="og:image" content="https://bmoviesx.com{e(f["poster"])}">\n<meta property="og:image:alt" content="{e(t)} poster">\n<meta name="twitter:card" content="summary">' # a parody gets no card of its own
     (out / f'{n}.html').write_text(f'''<!doctype html>
 <html lang="en">
 <head>
@@ -22,15 +23,13 @@ for n, f in films.items():
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(t)} · bMoviesX</title>
 <meta name="description" content="{e(about)}">
-<link rel="canonical" href="https://bmoviesx.com/film/{n}">
+{'<meta name="robots" content="noindex">' if f["parody"] or not f["video"] else f'<link rel="canonical" href="https://bmoviesx.com/film/{n}">'}
 <meta property="og:type" content="video.movie">
 <meta property="og:url" content="https://bmoviesx.com/film/{n}">
 <meta property="og:site_name" content="bMoviesX">
 <meta property="og:title" content="{e(t)}">
 <meta property="og:description" content="{e(about)}">
-<meta property="og:image" content="https://bmoviesx.com{e(f["poster"])}">
-<meta property="og:image:alt" content="{e(t)} poster">
-<meta name="twitter:card" content="summary">
+{card}
 {links}</head>
 <body>
 {top}<main class="wt xs-wrap">

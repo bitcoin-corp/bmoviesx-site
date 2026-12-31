@@ -1,9 +1,9 @@
 {
  "WEIRD": {
   "title": "That Weirdo Isn’t Satoshi!",
-  "poster": "/media/posters/that-weirdo-isn-t-satoshi.jpg",
+  "poster": "/media/posters/that-weirdo-isn-t-satoshi-2.jpg",
   "parody": false,
-  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-weirdo-1776124528--trailer-mixdown.mp4",
+  "video": "/media/films/weird-2.mp4",
   "story": "A retired librarian who has never owned a computer has spent ten years being mistaken for the inventor of Bitcoin. He thinks it’s the name of a racehorse. He charges the journalists outside his door two pounds a cup for tea.",
   "editor": true
  },
