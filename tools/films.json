@@ -1,0 +1,490 @@
+{
+ "WEIRD": {
+  "title": "That Weirdo Isn’t Satoshi!",
+  "poster": "/media/posters/that-weirdo-isn-t-satoshi-2.jpg",
+  "parody": false,
+  "video": "/media/films/weird-2.mp4",
+  "story": "A retired librarian who has never owned a computer has spent ten years being mistaken for the inventor of Bitcoin. He thinks it’s the name of a racehorse. He charges the journalists outside his door two pounds a cup for tea.",
+  "editor": true
+ },
+ "FLARE": {
+  "title": "Ashes of the Border",
+  "poster": "/media/posters/ashes-of-the-border.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-1776516088248-w1j1y5--trailer-mixdown.mp4?v=movofpf6",
+  "story": "A cartel courier turned hospice nurse drives south with her grandmother’s ashes and a shotgun, to a village that remembers her.",
+  "editor": true
+ },
+ "TEAPOT": {
+  "title": "The Teapot from Paraguay",
+  "poster": "/media/posters/the-teapot-from-paraguay.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-1776479878014-d6gg7x--trailer-mixdown.mp4?v=moyg7chh",
+  "story": "A retired Warrington solicitor inherits a cassette of her own voice confessing to a murder she hasn’t committed yet. She has nineteen days to find out who.",
+  "editor": true
+ },
+ "CICADA": {
+  "title": "The Cicada Room",
+  "poster": "/media/posters/the-cicada-room.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/trailer-cicada-1776464138--trailer-mixdown.mp4",
+  "story": "A boy hasn’t slept for 89 days. His brainwaves match the call of a cicada brood that came up the night it started, and something in the walls of the lab is counting down.",
+  "editor": true
+ },
+ "SPOON": {
+  "title": "Spoon from Space",
+  "poster": "/media/posters/spoon-from-space.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-1776178419286-s8xn18--trailer-mixdown.mp4?v=moxciw5x",
+  "story": "A retired astronaut finds a spoon in his honey pot. It isn’t from here, and somebody wants it back.",
+  "editor": true
+ },
+ "SCAM": {
+  "title": "Scammer’s Cartel",
+  "poster": "/media/posters/scammer-s-cartel-the-movie.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-shell-1777128924127-7eo74btt--alt-grokster-313737373231363037300a--trailer-mixdown.mp4?v=mp6wim2x",
+  "story": "An ageing cybersecurity Fed and a rich Saudi scammer circle each other in a group chat. The rivalry turns into a friendship when they see who’s been pulling the strings.",
+  "editor": true
+ },
+ "KWEG": {
+  "title": "$KWEG",
+  "poster": "/media/posters/kweg.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-kweg-20260423195929-cd958a92--alt-mobx3hbf--trailer-final-1777387018.mp4",
+  "story": "The self-appointed CEO of Bitcoin writes Scientific Letters nobody asked for, reviews them himself, and files patents that are definitely not about submarines.",
+  "editor": true
+ },
+ "SLVR": {
+  "title": "Silverfish in the Cathedral",
+  "poster": "/media/posters/silverfish-in-the-cathedral.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-chain-1776116328--trailer-mixdown.mp4?v=moyg3qns",
+  "story": "A weary exterminator is called to the Vatican. The bones in the reliquaries remember being alive, and whatever is eating them isn’t silverfish.",
+  "editor": true
+ },
+ "LIBRARIAN": {
+  "title": "The Last Librarian",
+  "poster": "/media/posters/the-last-librarian.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/trailer-preflight-1776432016--trailer-mixdown.mp4",
+  "story": "Paper books are banned. A stubborn librarian hides the last of the novels in the walls of her branch, and teaches a runaway to read aloud while the ministry closes in.",
+  "editor": true
+ },
+ "SALVG": {
+  "title": "Salvage Crew",
+  "poster": "/media/posters/salvage-crew.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/trailer-salvage-1776457578--trailer-mixdown.mp4",
+  "story": "A salvage crew in Apapa, Lagos opens an impounded container and finds a robot, half awake, speaking fluent Yoruba, and terrified of being switched off.",
+  "editor": true
+ },
+ "COPIES": {
+  "title": "Copies",
+  "poster": "/media/posters/copies.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/trailer-judge-1776467439039-3johdh--trailer-mixdown.mp4",
+  "story": "Dr. Elias Kane has spent ten years trying to bring his family back. Tests A to Y failed. Tonight something is duplicating. It just isn’t him.",
+  "editor": true
+ },
+ "CLCK": {
+  "title": "The Clockmakers Daughter",
+  "poster": "/media/posters/the-clockmakers-daughter.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-x402real-1776116027--trailer-mixdown.mp4",
+  "story": "Every clock the clockmaker’s daughter winds skips one second. A hundred years on, the missing seconds are a man standing in her workshop, asking for them back.",
+  "editor": true
+ },
+ "DREAM": {
+  "title": "The Cartographer Who Mapped Dreams",
+  "poster": "/media/posters/the-cartographer-who-mapped-dreams.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-x402-1776115932--trailer-mixdown.mp4",
+  "story": "A blind cartographer maps the dreams of people who have just died. A widow asks him to find her husband, and he reaches a place none of the others ever got to.",
+  "editor": true
+ },
+ "BREW": {
+  "title": "The Coffee Machine",
+  "poster": "/media/posters/the-coffee-machine.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-smoke-1776110501--trailer-mixdown.mp4?v=moyg1ajt",
+  "story": "A 1960s espresso machine in the basement of a failing Hollywood studio has seen enough terrible scripts. It takes the writers’ room hostage, and lets them go one good pitch at a time.",
+  "editor": true
+ },
+ "LIGHT": {
+  "title": "The Last Lighthouse",
+  "poster": "/media/posters/the-last-lighthouse.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/trailer-1778827684115-yd0vpw--trailer-mixdown.mp4?v=mp78takp",
+  "story": "A retired Arctic lighthouse keeper finds her abandoned station has been broadcasting messages from the 1950s. Something is answering.",
+  "editor": true
+ },
+ "BADBTC": {
+  "title": "Bad Bobbage",
+  "poster": "/media/posters/bad-bobbage.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/pitch-shell-1776968117322-e3rlsj7u--trailer-mixdown.mp4?v=moyfnhdf",
+  "story": "A demon-forged bounty hunter rides the Arizona desert after the people who wrote sloppy code, one shotgun shell at a time.",
+  "editor": true
+ },
+ "WINGZ": {
+  "title": "Sky Signal",
+  "poster": "/media/posters/sky-signal.jpg",
+  "parody": false,
+  "video": "https://api.b0ase.com/bmovies-assets/videos/trailer-1778680495464-wzi61q--trailer-mixdown.mp4?v=mp6vnap4",
+  "story": "A Hong Kong drone racer picks up a signal in the middle of a midnight race, and it leads to his own crew’s hiding place.",
+  "editor": false
+ },
+ "OFFKY": {
+  "title": "Off-Key Heroes",
+  "poster": "/media/posters/off-key-heroes.jpg",
+  "parody": false,
+  "video": "",
+  "story": "An animated musical comedy for the whole family, about a band who can’t quite hit the note.",
+  "editor": false
+ },
+ "FOLDX": {
+  "title": "The Fold",
+  "poster": "/media/posters/the-fold.jpg",
+  "parody": false,
+  "video": "",
+  "story": "A physicist can fold time and relive the last ten minutes of any crime scene. So can the killer, who is always one fold ahead.",
+  "editor": false
+ },
+ "TWOWX": {
+  "title": "The Weight of Water",
+  "poster": "/media/posters/the-weight-of-water.jpg",
+  "parody": false,
+  "video": "",
+  "story": "New Orleans, the 1970s. A longshoreman is secretly teaching himself to read when his grandson is accused of something he didn’t do.",
+  "editor": false
+ },
+ "LANTN": {
+  "title": "The Lantern That Forgot Its Flame",
+  "poster": "/media/posters/the-lantern-that-forgot-its-flame.jpg",
+  "parody": false,
+  "video": "",
+  "story": "Everybody is born with a lantern that holds their dreams. An eleven-year-old finds hers is completely dark, and sets out with a fox spirit to light it.",
+  "editor": false
+ },
+ "MIRPX": {
+  "title": "The Mirror Protocol",
+  "poster": "/media/posters/the-mirror-protocol.jpg",
+  "parody": false,
+  "video": "",
+  "story": "A therapist AI can mirror any patient exactly. Its maker starts sessions with himself, and the copy starts making decisions for him.",
+  "editor": false
+ },
+ "CARTO": {
+  "title": "The Cartographer of Empty Rooms",
+  "poster": "/media/posters/the-cartographer-of-empty-rooms.jpg",
+  "parody": false,
+  "video": "",
+  "story": "A blind cartographer who maps abandoned hotels finds a pattern in the floorplans that nobody alive could have put there.",
+  "editor": false
+ },
+ "ECHOE": {
+  "title": "Echoes Beneath Glacier 9",
+  "poster": "/media/posters/echoes-beneath-glacier-9.jpg",
+  "parody": false,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "GLASS": {
+  "title": "Glasshouse",
+  "poster": "/media/posters/glasshouse.jpg",
+  "parody": false,
+  "video": "",
+  "story": "A botanist alone in an Arctic station finds her seedlings arranging themselves into messages. Someone outside is reading them.",
+  "editor": false
+ },
+ "LULBY": {
+  "title": "Sub-Orbital Lullaby",
+  "poster": "/media/posters/sub-orbital-lullaby.jpg",
+  "parody": false,
+  "video": "",
+  "story": "On a decaying hotel in low orbit, a technician hears her dead daughter humming in the air recyclers, and follows the sound through three airlocks.",
+  "editor": false
+ },
+ "LONDON": {
+  "title": "Finding London",
+  "poster": "/media/posters/finding-london.jpg",
+  "parody": false,
+  "video": "",
+  "story": "A young woman from Shibuya moves to London and gets a job in a sushi restaurant.",
+  "editor": false
+ },
+ "MILE": {
+  "title": "The Last Mile",
+  "poster": "/media/posters/the-last-mile.jpg",
+  "parody": false,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "SIREN": {
+  "title": "The Siren",
+  "poster": "/media/posters/the-siren.jpg",
+  "parody": false,
+  "video": "",
+  "story": "A Glasgow paramedic’s ambulance keeps arriving before the call.",
+  "editor": false
+ },
+ "NEON5I": {
+  "title": "Neon Requiem",
+  "poster": "/media/posters/neon-requiem.jpg",
+  "parody": false,
+  "video": "",
+  "story": "In Lagos, a drone-delivery pilot intercepts a package holding the codes that could erase the city’s digital underclass.",
+  "editor": false
+ },
+ "NODDYTAX": {
+  "title": "Noddy is Taxi Driver",
+  "poster": "/media/posters/noddy-is-taxi-driver.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/sequences/original-noddy-taxi-driver-open-1781166031209.mp4",
+  "story": "",
+  "editor": false
+ },
+ "DEXWEB": {
+  "title": "Charlotte’s Dark Web",
+  "poster": "/media/posters/charlotte-s-dark-web.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/videos/original-charlottes-web-dexter--trailer-v3-mixdown.mp4?v=ofcxcbrx",
+  "story": "",
+  "editor": false
+ },
+ "TOTORO": {
+  "title": "The Descent into Totoro",
+  "poster": "/media/posters/the-descent-into-totoro.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/sequences/original-descent-into-totoro-open-1781151608482.mp4",
+  "story": "",
+  "editor": false
+ },
+ "THOMASUN": {
+  "title": "Thomas the Tank Engine: Unstoppable",
+  "poster": "/media/posters/thomas-the-tank-engine-unstoppable.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/videos/original-thomas-unstoppable--trailer-v3-mixdown.mp4?v=q90k8rb6",
+  "story": "",
+  "editor": false
+ },
+ "BAMBI": {
+  "title": "Bambi vs Rambo",
+  "poster": "/media/posters/bambi-vs-rambo.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/videos/original-bambi-vs-rambo--trailer-v3-mixdown.mp4?v=m4iucamt",
+  "story": "",
+  "editor": false
+ },
+ "MERMJAWS": {
+  "title": "The Little Mermaid Meets Jaws",
+  "poster": "/media/posters/the-little-mermaid-meets-jaws.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/videos/original-little-mermaid-jaws--trailer-v3-mixdown.mp4?v=uaiy1s4n",
+  "story": "",
+  "editor": false
+ },
+ "POOHBB": {
+  "title": "Winnie the Pooh meets Breaking Bad",
+  "poster": "/media/posters/winnie-the-pooh-meets-breaking-bad.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/sequences/original-pooh-breaking-bad-open-1781155915274.mp4",
+  "story": "",
+  "editor": false
+ },
+ "CAREDOME": {
+  "title": "Care Bears: Return to Thunderdome",
+  "poster": "/media/posters/care-bears-return-to-thunderdome.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/sequences/original-care-bears-thunderdome-open-1781445932489.mp4",
+  "story": "",
+  "editor": false
+ },
+ "SHREKMOB": {
+  "title": "Shrek’s Empire",
+  "poster": "/media/posters/shrek-s-empire.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/videos/original-shreks-empire/editor-trailer_cut_0-1781148387820.mp4",
+  "story": "",
+  "editor": false
+ },
+ "PINOCON": {
+  "title": "Pinocchio’s Confession",
+  "poster": "/media/posters/pinocchio-s-confession.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/videos/original-pinocchios-confession/editor-trailer_cut_0-1781126854521.mp4",
+  "story": "",
+  "editor": false
+ },
+ "CATRPED": {
+  "title": "The Very Hungry Caterpillar meets The Human Centipede",
+  "poster": "/media/posters/the-very-hungry-caterpillar-meets-the-human-centipede.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/sequences/original-caterpillar-human-centipede-open-1781171415079.mp4",
+  "story": "",
+  "editor": false
+ },
+ "CINPSYCH": {
+  "title": "Cinderella vs American Psycho",
+  "poster": "/media/posters/cinderella-vs-american-psycho.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/videos/original-cinderella-american-psycho/editor-trailer_cut_0-1781164504885.mp4",
+  "story": "",
+  "editor": false
+ },
+ "BAGDREAM": {
+  "title": "Bagpuss: Inception",
+  "poster": "/media/posters/bagpuss-inception.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/sequences/original-bagpuss-inception-open-1781158841297.mp4",
+  "story": "",
+  "editor": false
+ },
+ "SAMBACK": {
+  "title": "Fireman Sam on Brokeback Mountain",
+  "poster": "/media/posters/fireman-sam-on-brokeback-mountain.jpg",
+  "parody": true,
+  "video": "https://api.b0ase.com/storage/v1/object/public/bmovies-assets/sequences/original-fireman-sam-brokeback-open-1781154172003.mp4",
+  "story": "",
+  "editor": false
+ },
+ "BACKDRAF": {
+  "title": "Fireman Sam: Backdraft",
+  "poster": "/media/posters/fireman-sam-backdraft.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "PEPPAPIG": {
+  "title": "Peppa Pig: Hannibal",
+  "poster": "/media/posters/peppa-pig-hannibal.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "PEPPADEL": {
+  "title": "Peppa Pig: Delicatessen",
+  "poster": "/media/posters/peppa-pig-delicatessen.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "SPONGESI": {
+  "title": "SpongeBob SquarePants: The Shining",
+  "poster": "/media/posters/spongebob-squarepants-the-shining.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "CLANGXEN": {
+  "title": "The Clangers vs Alien",
+  "poster": "/media/posters/the-clangers-vs-alien.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "SUPERTED": {
+  "title": "SuperTed: The Boys",
+  "poster": "/media/posters/superted-the-boys.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "WOMBLES": {
+  "title": "The Wombles of Wimbledon: Hostile Takeover",
+  "poster": "/media/posters/the-wombles-of-wimbledon-hostile-takeover.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "POSTPAT": {
+  "title": "Postman Pat 2: The Shining",
+  "poster": "/media/posters/postman-pat-2-the-shining.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "PADBLOOD": {
+  "title": "Paddington: No Country for Old Bears",
+  "poster": "/media/posters/paddington-no-country-for-old-bears.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "DORADF": {
+  "title": "Dora the Explorer: Final Destination",
+  "poster": "/media/posters/dora-the-explorer-final-destination.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "GOLDNWA": {
+  "title": "Goldilocks meets N.W.A",
+  "poster": "/media/posters/goldilocks-meets-n-w-a.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "TOYSAW": {
+  "title": "Toy Story meets Saw",
+  "poster": "/media/posters/toy-story-meets-saw.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "SOOTYGF": {
+  "title": "Sooty & Sweep: The Godfather",
+  "poster": "/media/posters/sooty-sweep-the-godfather.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "ELMOFC": {
+  "title": "Elmo’s Fight Club",
+  "poster": "/media/posters/elmo-s-fight-club.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "BOBDEMO": {
+  "title": "Bob the Builder: Demolition Man",
+  "poster": "/media/posters/bob-the-builder-demolition-man.jpg",
+  "parody": true,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "CRACKFORCE": {
+  "title": "Crack Force One",
+  "poster": "/media/posters/crack-force-one.jpg",
+  "parody": false,
+  "video": "",
+  "story": "",
+  "editor": false
+ },
+ "SWARM": {
+  "title": "Midnight Swarm",
+  "poster": "/media/posters/midnight-swarm.jpg",
+  "parody": false,
+  "video": "",
+  "story": "",
+  "editor": false
+ }
+}
