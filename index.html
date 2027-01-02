@@ -430,6 +430,36 @@ footer{padding:36px var(--pad) calc(40px + env(safe-area-inset-bottom));border-t
 @media(max-width:700px){.rx-ghost,.rx-tx,.rx-lb,.rx-eq{display:none!important}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@800&display=swap" rel="stylesheet">
+<style>
+/* Giant-b hero (owner, 2 Jan 2027: the bWriterX format, keeping the film behind it and the carousel below).
+   Same shape for bMoviesX, bMusicX, bMintX and bChatX: set --gb (the service colour) and --gbg (the name's gradient). */
+.gb{--gb:#FF1F2D;--gbg:linear-gradient(100deg,#FF1F2D 18%,#ff9aa0 68%,#fff);min-height:0}
+.gb::before{background:linear-gradient(180deg,rgba(0,0,0,.8) 0,rgba(0,0,0,0) 22%),linear-gradient(0deg,#000 0,rgba(0,0,0,0) 30%),linear-gradient(90deg,rgba(0,0,0,.72) 0,rgba(0,0,0,.35) 55%,rgba(0,0,0,0) 100%)}
+.gb .xs-nav{max-width:1240px;padding:0 24px}.gb .xs-links>a{color:#fff}
+.gb .gb-in{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:36px;align-items:center;max-width:1240px;margin:0 auto;padding:56px 24px 88px;position:relative;z-index:2;width:100%;box-sizing:border-box}
+.gb .xs-h1{display:flex;align-items:baseline;font-size:clamp(76px,11.6vw,156px);line-height:.86;letter-spacing:-.055em!important;white-space:nowrap;margin:0}
+.gb .xs-h1 .xs-hb{height:1.07em;width:auto;flex:none;margin:0 .03em 0 0;translate:0 .1em;color:var(--gb)}
+.gb .xs-h1 .rx-g{background:var(--gbg);-webkit-background-clip:text;background-clip:text;filter:none;padding:0 .06em .16em 0;margin-bottom:-.16em}
+.gb .gb-line{margin:36px 0 0;font:700 clamp(32px,3.6vw,46px)/1.04 var(--xs-hf);letter-spacing:-.04em;color:#fff}
+.gb .xs-lede{margin:16px 0 26px;max-width:450px}
+.gb-b{position:absolute;z-index:-1;left:calc(50% + 110px);top:-70px;color:var(--gb);pointer-events:none}
+.gb-b svg{display:block;height:900px;width:auto}
+.gb-card{display:block;align-self:end;margin-top:110px;background:#08080a;border:1px solid rgba(255,255,255,.14);border-radius:28px;padding:18px;color:#f4f1e8;text-decoration:none;box-shadow:0 40px 80px -30px rgba(0,0,0,.9);transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.gb-card:hover{transform:translateY(-4px)}
+.gb-card .gb-top{display:flex;justify-content:space-between;font:600 14px/1.2 var(--xs-hf);color:#a9a69c;margin:0 2px 14px}
+.gb-card img{display:block;width:100%;height:auto;object-position:50% 22%;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
+.gb-card .gb-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:16px 2px 2px}
+.gb-card b{font:600 18px/1.25 var(--xs-hf)}
+.gb-card .gb-go{flex:none;background:var(--gb);color:#fff;border-radius:999px;padding:10px 16px;font:600 14px/1 var(--xs-hf)}
+@media (max-width:1020px){
+  .gb .gb-in{grid-template-columns:minmax(0,1fr);gap:0;padding:32px 16px 44px}
+  .gb .xs-h1{font-size:clamp(56px,19.6vw,168px)}
+  .gb .gb-line{margin-top:26px}
+  .gb-b{display:none}.gb .xs-nav{padding:0 16px}
+  .gb-card{position:relative;margin:72px 0 0;max-width:440px;width:100%;box-sizing:border-box;justify-self:center}
+}
+@media (max-width:640px){.gb .xs-snd{top:auto;bottom:auto;position:static;order:3;align-self:flex-end;margin:0 16px 20px}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -441,11 +471,13 @@ footer{padding:36px var(--pad) calc(40px + env(safe-area-inset-bottom));border-t
 <aside class="xs-strip" aria-label="bWalletX"><a href="https://bwalletx.com"><svg viewBox="23 8 74 100" aria-hidden="true" focusable="false"><defs><linearGradient id="xs-sg" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="105"><stop offset="0" stop-color="#FFE58A"/><stop offset=".55" stop-color="#FFD24D"/><stop offset="1" stop-color="#C98F00"/></linearGradient></defs><path fill="url(#xs-sg)" d="M45 12V72H27V30Z M27 72a33 33 0 1 1 66 0a33 33 0 1 1-66 0Z M45 72a15 15 0 1 0 30 0a15 15 0 1 0-30 0Z"/></svg><span>Part of <b>bWalletX</b></span><span class="xs-go" aria-hidden="true">&rarr;</span></a></aside>
 
 <main>
-<section class="xs-top" id="top" aria-labelledby="xs-h1">
+<section class="xs-top gb" id="top" aria-labelledby="xs-h1">
   <video id="hv" src="/media/hero-loop.mp4" poster="/media/hero-loop.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>
   <header class="xs-wrap xs-nav"><a class="xs-brand" href="/" aria-label="bMoviesX home"><svg viewBox="23 8 74 100" aria-hidden="true" focusable="false"><path fill="currentColor" d="M45 12V72H27V30Z M27 72a33 33 0 1 1 66 0a33 33 0 1 1-66 0Z M45 72a15 15 0 1 0 30 0a15 15 0 1 0-30 0Z"/></svg><span><span class="xs-sr">b</span><span class="xs-nm">Movies</span><i>X</i></span></a><nav class="xs-links" aria-label="Main"><a href="#films">Browse</a><a class="xs-hs" href="/studio">Studio</a><a class="xs-hs" href="#status">Status</a><a class="xs-hs" href="#how">For creators</a><span data-bwx-connect data-full></span></nav></header>
-  <div class="xs-wrap xs-in"><h1 class="xs-h1" id="xs-h1"><svg class="xs-hb" viewBox="23 8 74 100" aria-hidden="true" focusable="false"><path fill="currentColor" d="M45 12V72H27V30Z M27 72a33 33 0 1 1 66 0a33 33 0 1 1-66 0Z M45 72a15 15 0 1 0 30 0a15 15 0 1 0-30 0Z"/></svg><span class="xs-sr">b</span><span class="xs-nm rx-g">MoviesX</span></h1><p class="xs-lede">House originals and parodies from the bMovies studios, free to watch.</p><div class="xs-ctas"><a class="xs-btn xs-ghost" href="#films">Browse</a><a class="xs-btn xs-gold" href="https://bwalletx.com/get">Get bWalletX</a></div></div>
-  <div class="rx-ghost" aria-hidden="true">MOVIESX</div><div class="rx-lb" aria-hidden="true"></div><button class="xs-snd" id="xs-snd" type="button" aria-pressed="false">&#9834; Sound on</button>
+  <div class="gb-b" aria-hidden="true"><svg viewBox="27 12 66 93"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg></div>
+  <div class="gb-in"><div><h1 class="xs-h1" id="xs-h1"><svg class="xs-hb" viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg><span class="xs-sr">b</span><span class="xs-nm rx-g">MoviesX</span></h1><p class="gb-line">Watch it free.<br>Upload your own.</p><p class="xs-lede">House originals and parodies from the bMovies studios, free to watch.</p><div class="xs-ctas"><a class="xs-btn xs-ghost" href="#films">Browse</a><a class="xs-btn xs-gold" href="https://bwalletx.com/get">Get bWalletX</a></div></div>
+  <a class="gb-card" href="/film/WEIRD"><span class="gb-top"><span>bMoviesX</span><span>House original</span></span><img src="/media/satoshi-clip.jpg" alt="" width="640" height="360"><span class="gb-row"><b>That Weirdo Isn’t Satoshi!</b><span class="gb-go">Watch</span></span></a></div>
+  <button class="xs-snd" id="xs-snd" type="button" aria-pressed="false">&#9834; Sound on</button>
 </section>
 
 <section class="cfs xs-cfs" aria-labelledby="cf-top-h">
