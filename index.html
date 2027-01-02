@@ -449,7 +449,7 @@ footer{padding:36px var(--pad) calc(40px + env(safe-area-inset-bottom));border-t
 .gb-card .gb-top{display:flex;justify-content:space-between;font:600 14px/1.2 var(--xs-hf);color:#a9a69c;margin:0 2px 14px}
 .gb-card img{display:block;width:100%;height:auto;object-position:50% 22%;aspect-ratio:16/9;object-fit:cover;border-radius:14px}
 .gb-card .gb-row{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:16px 2px 2px}
-.gb-card b{font:600 18px/1.25 var(--xs-hf)}
+.gb-card b{font:600 18px/1.25 var(--xs-hf)}.gb-card small{display:block;margin-top:3px;font:400 13px/1.4 var(--xs-bf);color:#a9a69c}
 .gb-card .gb-go{flex:none;background:var(--gb);color:#fff;border-radius:999px;padding:10px 16px;font:600 14px/1 var(--xs-hf)}
 @media (max-width:1020px){
   .gb .gb-in{grid-template-columns:minmax(0,1fr);gap:0;padding:32px 16px 44px}
@@ -458,7 +458,7 @@ footer{padding:36px var(--pad) calc(40px + env(safe-area-inset-bottom));border-t
   .gb-b{display:none}.gb .xs-nav{padding:0 16px}
   .gb-card{position:relative;margin:72px 0 0;max-width:440px;width:100%;box-sizing:border-box;justify-self:center}
 }
-@media (max-width:640px){.gb .xs-snd{top:auto;bottom:auto;position:static;order:3;align-self:flex-end;margin:0 16px 20px}}
+@media (max-width:640px){.gb .xs-btn{flex:1 1 calc(50% - 5px);padding:0 12px}.gb .xs-gold{flex-basis:100%}.gb .xs-snd{top:auto;bottom:auto;position:static;order:3;align-self:flex-end;margin:0 16px 20px}}
 </style>
 </head>
 <body>
@@ -475,8 +475,8 @@ footer{padding:36px var(--pad) calc(40px + env(safe-area-inset-bottom));border-t
   <video id="hv" src="/media/hero-loop.mp4" poster="/media/hero-loop.jpg" muted loop playsinline preload="auto" aria-hidden="true"></video>
   <header class="xs-wrap xs-nav"><a class="xs-brand" href="/" aria-label="bMoviesX home"><svg viewBox="23 8 74 100" aria-hidden="true" focusable="false"><path fill="currentColor" d="M45 12V72H27V30Z M27 72a33 33 0 1 1 66 0a33 33 0 1 1-66 0Z M45 72a15 15 0 1 0 30 0a15 15 0 1 0-30 0Z"/></svg><span><span class="xs-sr">b</span><span class="xs-nm">Movies</span><i>X</i></span></a><nav class="xs-links" aria-label="Main"><a href="#films">Browse</a><a class="xs-hs" href="/studio">Studio</a><a class="xs-hs" href="#status">Status</a><a class="xs-hs" href="#how">For creators</a><span data-bwx-connect data-full></span></nav></header>
   <div class="gb-b" aria-hidden="true"><svg viewBox="27 12 66 93"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg></div>
-  <div class="gb-in"><div><h1 class="xs-h1" id="xs-h1"><svg class="xs-hb" viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg><span class="xs-sr">b</span><span class="xs-nm rx-g">MoviesX</span></h1><p class="gb-line">Watch it free.<br>Upload your own.</p><p class="xs-lede">House originals and parodies from the bMovies studios, free to watch.</p><div class="xs-ctas"><a class="xs-btn xs-ghost" href="#films">Browse</a><a class="xs-btn xs-gold" href="https://bwalletx.com/get">Get bWalletX</a></div></div>
-  <a class="gb-card" href="/film/WEIRD"><span class="gb-top"><span>bMoviesX</span><span>House original</span></span><img src="/media/satoshi-clip.jpg" alt="" width="640" height="360"><span class="gb-row"><b>That Weirdo Isn’t Satoshi!</b><span class="gb-go">Watch</span></span></a></div>
+  <div class="gb-in"><div><h1 class="xs-h1" id="xs-h1"><svg class="xs-hb" viewBox="27 12 66 93" aria-hidden="true" focusable="false"><path fill="currentColor" fill-rule="evenodd" d="M45 12V42.6A33 33 0 1 1 27 72V30ZM60 57a15 15 0 1 0 0 30a15 15 0 0 0 0-30Z"/></svg><span class="xs-sr">b</span><span class="xs-nm rx-g">MoviesX</span></h1><p class="gb-line">Make a film.<br>Sell it by the view.</p><p class="xs-lede">People pay small amounts to watch, from their wallet to yours. That part comes next. Today, watch the house films and cut your own in the studio.</p><div class="xs-ctas"><a class="xs-btn xs-ghost" href="#films">Browse</a><a class="xs-btn xs-ghost" href="/studio">Open the studio</a><a class="xs-btn xs-gold" href="https://bwalletx.com/get">Get bWalletX</a></div></div>
+  <a class="gb-card" href="https://scammerscartel.com"><span class="gb-top"><span>Scammers Cartel</span><span>Episode 1</span></span><img src="/media/scam-city-blues-ep1.webp" alt="The Scammers Cartel crew in the diner at sunrise" width="960" height="540"><span class="gb-row"><b>Scam City Blues<small>The cartoon. In production now.</small></b><span class="gb-go">Meet the crew</span></span></a></div>
   <button class="xs-snd" id="xs-snd" type="button" aria-pressed="false">&#9834; Sound on</button>
 </section>
 
@@ -631,6 +631,12 @@ footer{padding:36px var(--pad) calc(40px + env(safe-area-inset-bottom));border-t
     [].forEach.call(c.querySelectorAll('a'),function(l){if(a===0)l.removeAttribute('tabindex');else l.setAttribute('tabindex','-1')})});
     [].forEach.call(dots.children,function(b,i){b.setAttribute('aria-current',i===cur?'true':'false')})}
   function go(i){cur=(i+cards.length)%cards.length;layout()}
+  // Turns by itself every 4s (owner, 2 Jan 2027). Waits 12s after any touch, click or key; stops on hover, focus, off screen and for reduced motion.
+  var box=cf.parentNode,hold=0,seen=false,over=false;
+  ['pointerdown','keydown','wheel','click'].forEach(function(n){box.addEventListener(n,function(){hold=Date.now()+12000},{passive:true})});
+  box.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')over=true});box.addEventListener('pointerleave',function(){over=false});
+  new IntersectionObserver(function(e){seen=e[0].isIntersecting},{threshold:.4}).observe(cf);
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(function(){if(seen&&!over&&!document.hidden&&Date.now()>hold&&!box.querySelector(':focus-visible'))go(cur+1)},4000);
   document.getElementById('cfPrev').onclick=function(){go(cur-1)};document.getElementById('cfNext').onclick=function(){go(cur+1)};
   [].forEach.call(dots.children,function(b,i){b.onclick=function(){go(i)}});
   cf.addEventListener('click',function(e){if(dragged){dragged=false;e.preventDefault();return}var c=e.target.closest('.cf-card');if(c&&+c.dataset.i!==cur){e.preventDefault();go(+c.dataset.i)}});
